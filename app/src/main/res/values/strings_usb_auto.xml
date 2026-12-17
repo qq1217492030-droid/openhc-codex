@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 设置页：插线时不再弹窗（含插线就连） -->
+    <string name="settings_usb_auto">插线时不再弹窗</string>
+    <string name="settings_usb_auto_hint_off">关着时，每次插线都要在系统弹框里点两次「确定」。打开后，第一次插手机时在弹框里勾选「默认使用」（有的车机写作「默认情况下用于该 USB 设备」）再点确定，以后插线就自动打开 OpenHC 并连接。改完立即生效。</string>
+    <string name="settings_usb_auto_hint_on">第一次插手机时，在系统弹框里勾选「默认使用」（有的车机写作「默认情况下用于该 USB 设备」）再点确定；手机切换后还会再弹一次，同样勾选。之后插上就自动连接。换手机要重新勾选；第一次没连上就拔线等 5 秒再插。开着时插上华为、荣耀手机（哪怕只是充电）都会打开 OpenHC。改完立即生效。</string>
+</resources>

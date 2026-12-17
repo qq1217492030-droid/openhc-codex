@@ -1,0 +1,13 @@
+**/oh_modules/
+**/.hvigor/
+**/.cxx/
+**/.cache/
+.idea/
+.sign/
+.clangd
+.clang-tidy
+entry/src/main/ets/LocalTls.ets
+build-profile.json5
+*.hap
+*.p7b
+*.cer

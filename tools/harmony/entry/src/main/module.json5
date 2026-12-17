@@ -1,0 +1,8 @@
+{
+ "module":{"name":"entry","type":"entry","mainElement":"EntryAbility","deviceTypes":["phone"],
+ "deliveryWithInstall":true,"installationFree":false,"pages":"$profile:main_pages",
+ "requestPermissions":[{"name":"ohos.permission.INTERNET"}],
+ "abilities":[{"name":"EntryAbility","srcEntry":"./ets/EntryAbility.ets","exported":true,
+ "icon":"$media:icon","label":"$string:app_name","startWindowIcon":"$media:icon","startWindowBackground":"$color:bg",
+ "skills":[{"entities":["entity.system.home"],"actions":["ohos.want.action.home"]}]}]}
+}

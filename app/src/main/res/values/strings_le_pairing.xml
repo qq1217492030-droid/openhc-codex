@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 设置页「连接方式」：补全手机蓝牙配对 -->
+    <string name="settings_le_pair">补全手机蓝牙配对</string>
+    <string name="settings_le_pair_hint">能扫码连上、但上车后手机不自动连时试试：按提示在手机的蓝牙设置里配对一次，之后就能免扫码连接。</string>
+    <string name="settings_le_pair_value">打开</string>
+
+    <!-- 补配对对话框 -->
+    <string name="le_pair_title">补全手机蓝牙配对</string>
+    <string name="le_pair_done">完成</string>
+    <string name="le_pair_cancel">取消</string>
+    <string name="le_pair_preparing">正在准备配对入口…</string>
+    <string name="le_pair_advertising">请在手机「设置 → 蓝牙 → 可用设备」里点「%1$s」配对；车机或手机上弹出配对请求时点「配对」。配好后点下面的「完成」，再试免扫码连接（手机弹出「发现车机」时点连接）。\n\n这期间车机的蓝牙名称临时改成「%1$s」，点「完成」或「取消」后改回原来的。</string>
+    <string name="le_pair_bonding">手机正在和车机配对：车机或手机上弹出配对请求时，看两边显示的数字一样就点「配对」。</string>
+    <string name="le_pair_paired">手机已完成蓝牙配对。点「完成」恢复车机蓝牙名称，再试免扫码连接（手机弹出「发现车机」时点连接）；还是要扫码的话，这个办法对这台车机不起作用。</string>
+    <string name="le_pair_bond_failed">这次配对没有完成（取消了或超时）。可以在手机上再点一次「%1$s」重试。</string>
+    <string name="le_pair_expired">离开本应用太久，配对入口已经关了，车机蓝牙名称也已改回。要配对请重新打开。</string>
+    <string name="le_pair_failed_no_bluetooth">这台车机没有蓝牙，用不了这个办法。</string>
+    <string name="le_pair_failed_bluetooth_off">车机蓝牙没开。请先打开蓝牙，再点「补全手机蓝牙配对」。</string>
+    <string name="le_pair_failed_permissions">缺「附近的设备」权限，开不了配对入口。请在系统设置里给 OpenHC 打开这个权限后再试。</string>
+    <string name="le_pair_failed_name_unknown">读不到车机原来的蓝牙名称（或者它现在就叫「%1$s」），为了以后能改回去，这次不改名、不开配对入口。名称不对的话，请先在车机系统的蓝牙设置里改回原来的再试。</string>
+    <string name="le_pair_failed_name_not_saved">记不下车机原来的蓝牙名称，这次不改名、不开配对入口。</string>
+    <string name="le_pair_failed_rename">车机系统不让改蓝牙名称，这次不开配对入口。</string>
+    <string name="le_pair_failed_gatt">车机开不了配对用的蓝牙服务（%1$s）。点「完成」后再试一次。</string>
+    <string name="le_pair_failed_unsupported">这台车机不支持 BLE 广播，用不了这个办法。</string>
+    <string name="le_pair_failed_busy">车机同时能发的蓝牙广播不够用（OpenHC 等手机回连时也在发）。可以先在首页点「停止」，再来补配对。</string>
+    <string name="le_pair_failed_advertising">车机没能发出配对广播（%1$s）。点「完成」后再试一次。</string>
+    <string name="le_pair_reason_unknown">原因不明</string>
+</resources>

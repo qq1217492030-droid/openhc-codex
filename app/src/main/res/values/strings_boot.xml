@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 设置页：开机自动打开 -->
+    <string name="settings_boot_title">启动</string>
+    <string name="settings_boot">开机自动打开 OpenHC</string>
+    <string name="settings_boot_hint">车机开机、或熄火后再点火时自动打开 OpenHC。有的车机还要在系统里允许自启动，打开后按下面的提示设置。下次开机或点火时生效。</string>
+    <string name="settings_boot_wired">开机打开 OpenHC 后等插线，插上手机就连接。</string>
+    <string name="settings_boot_wireless_both">开着「插线时不再弹窗」：开机后打开 OpenHC，自动连上次用无线连过的手机（手机蓝牙要连着车机）；插上手机（或开机时已经插着）就改走有线。</string>
+    <string name="settings_boot_wireless_blocked">没开「插线时不再弹窗」：开机后进入等插线；用无线连过的手机蓝牙连上车机时，改走无线自动连接。</string>
+    <string name="settings_boot_overlay_granted">悬浮窗权限：已允许</string>
+    <string name="settings_boot_overlay_missing">还差悬浮窗权限：没有它，开机和自动连接时打不开 OpenHC。点这里去开；找不到的话，在车机系统设置的「应用」里找到 OpenHC，打开「悬浮窗」或「显示在其他应用上层」。</string>
+    <string name="settings_boot_overlay_not_needed">这台车机是安卓 %1$s，不需要悬浮窗权限。</string>
+    <string name="settings_boot_autostart_note">有的车机默认不让应用开机自启，要在系统的「自启动管理」或「后台启动」里允许 OpenHC；有的系统每次更新应用后要再允许一次。</string>
+    <string name="settings_boot_open_app_settings">打开系统里 OpenHC 的设置页</string>
+    <string name="settings_boot_autostart_title">系统自启动管理</string>
+    <string name="settings_boot_byd_title">比亚迪后台启动</string>
+    <string name="settings_boot_byd_note">比亚迪车机：在「选择禁止后台启动项」里关掉 OpenHC 的开关，「开机自动打开」和「自动连接手机」才能用。每次更新 OpenHC 后都要再关一次。</string>
+    <string name="settings_boot_open_byd">打开比亚迪的后台启动设置</string>
+    <string name="settings_boot_last">上次开机：%1$s（%2$s）：%3$s</string>
+    <string name="settings_boot_fresh">系统刚启动</string>
+    <string name="settings_boot_resent">系统已运行 %1$d 分钟，多半是熄火后再点火</string>
+    <string name="settings_boot_outcome_pending">已请求打开界面，之后没有结果</string>
+    <string name="settings_boot_outcome_opened">已打开 OpenHC</string>
+    <string name="settings_boot_outcome_covered">打开过，但被车机自己的界面盖住了</string>
+    <string name="settings_boot_outcome_no_overlay">没打开：没有悬浮窗权限，系统不让后台应用打开界面</string>
+    <string name="settings_boot_outcome_not_shown">没打开（多半被系统拦了）</string>
+    <string name="settings_boot_outcome_failed">打开界面出错</string>
+    <string name="settings_boot_not_seen">这次安装或更新以后还没收到过开机广播。重新开过车机还是这样的话，多半是被系统的自启动管理拦了。</string>
+    <string name="settings_boot_no_settings_page">这台车机上没有对应的系统设置页，请在车机的系统设置里手动找。</string>
+    <string name="settings_boot_outcome_silent_wired">没打开界面，在后台等插线</string>
+    <string name="settings_boot_outcome_silent_wireless">没打开界面，无线在后台等手机</string>
+    <string name="settings_boot_outcome_silent_standby">没打开界面，在后台待命：用无线连过的手机蓝牙连上车机时再打开、自动连接</string>
+
+    <!-- 设置页：开机静默连接 -->
+    <string name="settings_boot_silent">开机静默连接</string>
+    <string name="settings_boot_silent_hint">开机打开 OpenHC 时不显示首页，在后台等手机，连上了才显示投屏画面。等插线时通知栏有一条常驻通知。下次开机或点火时生效。</string>
+    <string name="settings_boot_silent_needs_boot">要先打开上面的「开机自动打开 OpenHC」。</string>
+    <string name="settings_boot_silent_needs_vpn">有线还没同意过 VPN 授权：先插上手机连一次有线，在弹框里同意，之后开机才能在后台等插线；在那之前开机照常打开首页。</string>
+    <string name="settings_boot_silent_needs_notifications">没有通知权限：后台等待时看不到常驻通知。点这里去开。</string>
+    <string name="settings_boot_silent_wired">开机后不打开首页，在后台等插线；手机连上开始投屏时才把投屏画面带到前台（首次配对要输连接码时也会露出来）。</string>
+    <string name="settings_boot_silent_wireless_both">开机后不打开首页，在后台待命：用无线连过的手机蓝牙连上车机时，打开 OpenHC 自动连接；插上手机（或开机时已经插着）就改走有线。</string>
+    <string name="settings_boot_silent_wireless_blocked">开机后不打开首页，在后台等插线；用无线连过的手机蓝牙连上车机时，打开 OpenHC 改走无线自动连接。</string>
+    <string name="settings_boot_overlay_missing_silent">还差悬浮窗权限：没有它，手机连上时投屏画面出不来。点这里去开；找不到的话，在车机系统设置的「应用」里找到 OpenHC，打开「悬浮窗」或「显示在其他应用上层」。</string>
+</resources>

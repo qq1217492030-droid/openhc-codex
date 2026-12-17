@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenHC</string>
+    <string name="home_tagline">开源的华为手机投屏接收端，装在车机上使用。与华为、比亚迪等公司无关。</string>
+    <string name="home_version">版本 %1$s</string>
+
+    <!-- 操作 -->
+    <string name="action_start">开始</string>
+    <string name="action_stop">停止</string>
+    <string name="action_settings">设置</string>
+    <string name="action_back">返回</string>
+    <!-- 设置项标题旁的「?」：点开看说明（读屏用） -->
+    <string name="row_help">说明</string>
+    <string name="row_help_shown">已展开</string>
+    <string name="row_help_hidden">已收起</string>
+    <string name="action_show_projection">回到投屏画面</string>
+    <string name="action_retry_now">立即重试</string>
+    <string name="action_grant_vpn">去授权</string>
+    <string name="action_reset_trust">清除配对记录并重试</string>
+    <string name="action_save">保存</string>
+    <string name="action_clear">清除</string>
+
+    <!-- 连接阶段 -->
+    <string name="phase_idle">未开始</string>
+    <string name="phase_preparing">正在准备</string>
+    <string name="phase_waiting_for_phone">等待插线</string>
+    <string name="phase_usb_debugging">需要关闭 USB 调试</string>
+    <string name="phase_usb_permission">等待 USB 授权</string>
+    <string name="phase_confirm_on_phone">请在手机上点「连接」</string>
+    <string name="phase_connecting">正在连接</string>
+    <string name="phase_pairing">配对中</string>
+    <string name="phase_projecting">投屏中</string>
+    <string name="phase_stopping">正在断开</string>
+    <string name="phase_replug">请拔线后重插</string>
+
+    <!-- 阶段说明 -->
+    <string name="hint_idle">用数据线把华为手机插到车机的 USB 口就会连接。</string>
+    <string name="hint_preparing">正在读取配置、准备监听…</string>
+    <string name="hint_waiting_for_phone">用数据线把华为手机插到车机的 USB 口。手机保持解锁，并关闭 USB 调试。</string>
+    <string name="hint_usb_debugging">手机开着 USB 调试时不响应车机。请在手机的「开发人员选项」里关闭「USB 调试」，关闭后会自动继续。</string>
+    <string name="hint_usb_permission_phone">请在车机弹出的对话框里允许 OpenHC 访问这台手机。</string>
+    <string name="hint_usb_permission_network">手机已经切换过来，请再允许一次 USB 访问。</string>
+    <string name="hint_sending_car_info">正在通知手机切换…</string>
+    <string name="hint_phone_switch">等待手机响应。第一次连接这台车机时，手机上会弹出确认框，请点「连接」。</string>
+    <string name="hint_phone_switch_slow">手机上有确认框请点「连接」。没有弹框的话，多半是这次插入手机不理车机：请拔掉数据线，等 5 秒以上再插回。</string>
+    <string name="hint_opening_network">正在建立 USB 网络…</string>
+    <string name="hint_waiting_phone_link">USB 网络已通，等待手机连接…</string>
+    <string name="hint_connecting">正在连接手机…</string>
+    <string name="hint_handshake">手机已连上，正在握手…</string>
+    <string name="hint_waiting_auth">握手完成，等待手机发起认证…</string>
+    <string name="hint_authenticating">正在认证（免码回连）…</string>
+    <string name="hint_device_session">认证成功，正在建立设备会话…</string>
+    <string name="hint_waiting_projection">设备会话已建立，等待手机开始投屏…</string>
+    <string name="hint_negotiating">正在协商投屏参数…</string>
+    <string name="hint_pairing_wait">第一次连接这台车机，需要配对，正在生成连接码…</string>
+    <string name="hint_pairing">第一次连接这台车机：请在手机上输入下面的连接码。</string>
+    <string name="hint_projecting">%1$d×%2$d · %3$d fps</string>
+    <string name="hint_projecting_waiting_frame">%1$d×%2$d · %3$d fps，等待第一帧画面…</string>
+    <string name="hint_projecting_no_touch">%1$d×%2$d · %3$d fps。这次手机没有开放触摸，只能看画面。</string>
+    <string name="hint_stopping">正在断开连接，请稍候…</string>
+    <string name="hint_replug_unplug">这次插入已经用过，手机不会再响应车机。请拔掉数据线，等 5 秒以上再插回。</string>
+    <string name="hint_replug_wait">已拔下。再等几秒后插回，就会自动连接。</string>
+
+    <!-- 提示与错误 -->
+    <string name="notice_identity_missing">安装包不完整，连不了手机，请重新安装。</string>
+    <string name="notice_identity_invalid">安装包不完整，连不了手机（%1$s），请重新安装。</string>
+    <string name="notice_vpn_required">有线连接需要 VPN 授权：只用来建一块本应用专用的虚拟网卡连手机，不影响车机自己上网。</string>
+    <string name="notice_vpn_unavailable">这台车机不能用 VPN，无法有线连接：%1$s</string>
+    <string name="notice_trust_corrupt">配对记录文件损坏（%1$s）。清除后，已配对的手机都要重新输入连接码。</string>
+    <string name="notice_trust_unavailable">读不了配对记录：%1$s</string>
+    <string name="notice_start_failed">无法开始：%1$s</string>
+    <string name="notice_ended">上次连接结束：%1$s</string>
+    <string name="vpn_dialog_missing">系统里没有 VPN 授权页</string>
+
+    <!-- 结束原因 -->
+    <string name="end_user_stop">已停止</string>
+    <string name="end_with_detail">%1$s（%2$s）</string>
+    <string name="end_failure">出错（%1$s）</string>
+    <string name="end_wired_busy">上一次有线连接还没结束，请稍后再试；还不行就重启应用</string>
+    <string name="end_wired_usb_host_unsupported">车机不支持 USB 主机模式，用不了有线连接</string>
+    <string name="end_wired_vpn_consent">没有 VPN 授权</string>
+    <string name="end_wired_vpn_unavailable">系统不允许使用 VPN</string>
+    <string name="end_wired_vpn_failed">建立虚拟网卡失败</string>
+    <string name="end_wired_phone_not_found">没有等到手机插入</string>
+    <string name="end_wired_usb_denied">USB 访问被拒绝</string>
+    <string name="end_wired_usb_timeout">等待 USB 授权超时</string>
+    <string name="end_wired_car_info_failed">通知手机切换失败</string>
+    <string name="end_wired_phone_did_not_switch">手机没有切换过来（手机上没点「连接」，或者这次插入手机不理车机）</string>
+    <string name="end_wired_usb_network_unusable">手机的 USB 网络用不了</string>
+    <string name="end_wired_phone_unplugged">手机断开了（拔掉了数据线，或者手机结束了连接）</string>
+    <string name="end_wired_link_lost">USB 连接出错</string>
+    <string name="end_wired_vpn_revoked">VPN 授权被撤销（被别的 VPN 应用顶替，或在系统设置里断开了）</string>
+    <string name="end_wired_tunnel_closed">虚拟网卡被系统关闭</string>
+    <string name="end_wired_error">意外错误</string>
+    <string name="end_session_handshake_timeout">手机没有按时完成握手</string>
+    <string name="end_session_auth_closed">配对没有完成：手机断开了认证（在手机上取消了，或者连接码输错了）</string>
+    <string name="end_session_not_trusted">手机要求免码回连，但车机上没有它的配对记录。请在手机上删除这台车机，再重新连接配对。</string>
+    <string name="end_session_auth_failed">认证失败（%1$s）</string>
+    <string name="end_session_keepalive">手机没有响应（保活超时）</string>
+    <string name="end_projection_teardown">手机结束了投屏</string>
+    <string name="end_projection_control_closed">手机关闭了投屏控制连接</string>
+    <string name="end_projection_video_closed">视频连接结束</string>
+    <string name="end_projection_remote_closed">触摸回传连接断开</string>
+
+    <!-- 投屏页 -->
+    <string name="projection_waiting_frame">正在等待手机画面…</string>
+    <string name="projection_decoder_problem">解码器不可用：%1$s</string>
+
+    <!-- 设置 -->
+    <string name="settings_title">设置</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+    <string name="settings_apply_hint">大部分改动下次连接时生效</string>
+    <string name="reconnect_reminder_title">需要重新连接</string>
+    <string name="reconnect_reminder_projecting">「%1$s」已保存，正在投屏的这次不会变。断开后重新连接，就会用上新设置。</string>
+    <string name="reconnect_reminder_waiting">「%1$s」已保存，这次等待用的还是旧设置。点「停止」，再重新开始连接，就会用上新设置。</string>
+    <string name="reconnect_reminder_ok">知道了</string>
+    <string name="settings_fps">画面流畅度（帧率）</string>
+    <string name="settings_fps_auto">自动：按屏幕刷新率（%1$d fps）</string>
+    <string name="settings_fps_fixed">%1$d 帧</string>
+    <string name="settings_fps_hint">帧率比车机屏幕的刷新率高时，画面会隔几秒跳一下，一般选「自动」。</string>
+    <string name="settings_ui_scale">界面大小</string>
+    <string name="settings_ui_scale_default">标准</string>
+    <string name="settings_ui_scale_hint">只改投屏画面里手机界面的大小，清晰度、流畅度不变。75% 和 65% 还没在车上试过，排版乱了就调回来。下次连接生效。</string>
+    <string name="settings_bt">车机蓝牙地址</string>
+    <string name="settings_bt_current_property">当前使用：%1$s（读自车机系统）</string>
+    <string name="settings_bt_current_manual">当前使用：%1$s（手动填写）</string>
+    <string name="settings_bt_current_unavailable">当前：没有取到，按 02:00:00:00:00:00 处理（有线照样能连）</string>
+    <string name="settings_bt_manual_label">手动填写（格式 AA:BB:CC:DD:EE:FF）</string>
+    <string name="settings_bt_invalid">格式不对，或者是占位地址</string>
+    <string name="settings_bt_hint">一般不用填。无线连接优先用车机系统里读到的地址，读不到才用这里填的；有线连接填了就用填的。地址变了，手机会把车机当成另一台车，要重新输连接码配对。</string>
+
+    <!-- 通知 -->
+    <string name="notification_channel_name">投屏连接</string>
+    <string name="notification_projecting">OpenHC 正在投屏</string>
+    <string name="notification_projecting_text">点按回到 OpenHC</string>
+    <string name="notification_connecting">OpenHC 正在连接手机</string>
+    <string name="notification_connecting_text">请按车机屏幕上的提示操作</string>
+    <string name="notification_pairing_text">请在手机上输入车机屏幕上的连接码</string>
+    <string name="notification_waiting">OpenHC 正在等待手机</string>
+    <string name="notification_waiting_text">用数据线把华为手机插到车机上</string>
+    <string name="notification_replug_text">请拔掉数据线，等 5 秒以上再插回</string>
+    <string name="notification_stopping_text">正在断开连接</string>
+</resources>
